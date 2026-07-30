@@ -1,0 +1,1552 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Happy Friendship Day 💜</title>
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<style>
+
+:root{
+
+--bg:#060012;
+
+--purple:#b388ff;
+
+--purpleDark:#7d4bdb;
+
+--pink:#ff9cf3;
+
+--cyan:#7ee8fa;
+
+--glass:rgba(255,255,255,.08);
+
+--glassBorder:rgba(255,255,255,.14);
+
+}
+
+*{
+
+margin:0;
+
+padding:0;
+
+box-sizing:border-box;
+
+font-family:Poppins,sans-serif;
+
+}
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+body{
+
+background:#060012;
+
+color:#fff;
+
+overflow-x:hidden;
+
+min-height:100vh;
+
+position:relative;
+
+}
+
+/* =====================
+GALAXY BACKGROUND
+===================== */
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+inset:0;
+
+background:
+
+radial-gradient(circle at 20% 20%,rgba(179,136,255,.25),transparent 32%),
+
+radial-gradient(circle at 85% 25%,rgba(0,180,255,.18),transparent 30%),
+
+radial-gradient(circle at 50% 90%,rgba(255,0,180,.18),transparent 40%),
+
+linear-gradient(#060012,#100027,#1a0033);
+
+animation:galaxyMove 18s ease-in-out infinite alternate;
+
+z-index:-5;
+
+}
+
+@keyframes galaxyMove{
+
+from{
+
+transform:scale(1);
+
+filter:hue-rotate(0deg);
+
+}
+
+to{
+
+transform:scale(1.15);
+
+filter:hue-rotate(35deg);
+
+}
+
+}
+
+/* =====================
+AURORA
+===================== */
+
+.aurora{
+
+position:fixed;
+
+inset:0;
+
+pointer-events:none;
+
+background:
+
+linear-gradient(120deg,
+
+transparent,
+
+rgba(0,255,255,.08),
+
+transparent,
+
+rgba(255,0,255,.08),
+
+transparent);
+
+background-size:400% 400%;
+
+animation:aurora 12s linear infinite;
+
+z-index:-4;
+
+}
+
+@keyframes aurora{
+
+0%{
+
+background-position:0% 50%;
+
+}
+
+100%{
+
+background-position:100% 50%;
+
+}
+
+}
+
+/* =====================
+STARS
+===================== */
+
+.stars{
+
+position:fixed;
+
+inset:0;
+
+overflow:hidden;
+
+z-index:-3;
+
+}
+
+.star{
+
+position:absolute;
+
+width:2px;
+
+height:2px;
+
+background:white;
+
+border-radius:50%;
+
+animation:twinkle 3s infinite;
+
+}
+
+@keyframes twinkle{
+
+0%,100%{
+
+opacity:.25;
+
+transform:scale(1);
+
+}
+
+50%{
+
+opacity:1;
+
+transform:scale(2);
+
+}
+
+}
+
+/* =====================
+SHOOTING STAR
+===================== */
+
+.shooting{
+
+position:absolute;
+
+width:140px;
+
+height:2px;
+
+background:
+
+linear-gradient(to right,#fff,transparent);
+
+transform:rotate(-35deg);
+
+animation:shoot 7s linear infinite;
+
+}
+
+@keyframes shoot{
+
+0%{
+
+transform:
+translate(-250px,-150px)
+rotate(-35deg);
+
+opacity:0;
+
+}
+
+10%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:
+translate(1800px,900px)
+rotate(-35deg);
+
+opacity:0;
+
+}
+
+}
+/* =====================
+CURSOR GLOW
+===================== */
+
+.cursorGlow{
+
+position:fixed;
+
+width:260px;
+
+height:260px;
+
+border-radius:50%;
+
+background:
+radial-gradient(circle,
+rgba(179,136,255,.28),
+transparent 70%);
+
+filter:blur(25px);
+
+pointer-events:none;
+
+transform:translate(-50%,-50%);
+
+z-index:-2;
+
+transition:
+left .08s linear,
+top .08s linear;
+
+}
+
+/* =====================
+SAKURA PETALS
+===================== */
+
+.petal{
+
+position:fixed;
+
+top:-40px;
+
+font-size:22px;
+
+pointer-events:none;
+
+animation:petalFall linear forwards;
+
+z-index:5;
+
+}
+
+@keyframes petalFall{
+
+0%{
+
+transform:
+translateY(0)
+translateX(0)
+rotate(0deg);
+
+opacity:0;
+
+}
+
+15%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:
+translateY(115vh)
+translateX(120px)
+rotate(540deg);
+
+opacity:0;
+
+}
+
+}
+
+/* =====================
+LAYOUT
+===================== */
+
+.container{
+
+width:min(1100px,92%);
+
+margin:auto;
+
+}
+
+section{
+
+padding:80px 0;
+
+}
+
+/* =====================
+HERO
+===================== */
+
+.hero{
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+}
+
+.glass{
+
+background:var(--glass);
+
+border:1px solid var(--glassBorder);
+
+backdrop-filter:blur(18px);
+
+padding:60px;
+
+border-radius:32px;
+
+box-shadow:
+
+0 0 40px rgba(179,136,255,.15),
+
+0 25px 80px rgba(0,0,0,.45);
+
+transition:.45s;
+
+}
+
+.glass:hover{
+
+transform:translateY(-8px);
+
+box-shadow:
+
+0 0 60px rgba(179,136,255,.35),
+
+0 35px 90px rgba(0,0,0,.5);
+
+}
+
+.hero h1{
+
+font-size:64px;
+
+font-weight:800;
+
+line-height:1.1;
+
+background:
+
+linear-gradient(
+90deg,
+var(--pink),
+var(--purple),
+var(--cyan));
+
+-webkit-background-clip:text;
+
+-webkit-text-fill-color:transparent;
+
+margin-bottom:20px;
+
+}
+
+.hero p{
+
+font-size:22px;
+
+line-height:1.8;
+
+color:#ece8ff;
+
+}
+
+#typing{
+
+font-weight:600;
+
+color:#ffd6ff;
+
+min-height:36px;
+
+display:block;
+
+margin-top:8px;
+
+}
+
+/* =====================
+BUTTON
+===================== */
+
+.scrollBtn{
+
+display:inline-block;
+
+margin-top:45px;
+
+padding:16px 42px;
+
+border-radius:60px;
+
+text-decoration:none;
+
+font-size:18px;
+
+font-weight:600;
+
+background:
+
+linear-gradient(
+90deg,
+var(--purple),
+var(--purpleDark));
+
+color:white;
+
+transition:.35s;
+
+}
+
+.scrollBtn:hover{
+
+transform:
+translateY(-6px)
+scale(1.03);
+
+box-shadow:
+
+0 0 35px rgba(179,136,255,.7);
+
+}
+/* =====================
+ENVELOPE SECTION
+===================== */
+
+.envelopeSection{
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+padding:90px 20px;
+
+}
+
+.envelope{
+
+position:relative;
+
+width:340px;
+
+height:235px;
+
+cursor:pointer;
+
+perspective:1200px;
+
+transition:.5s;
+
+}
+
+.envelope:hover{
+
+transform:scale(1.05);
+
+}
+
+.back{
+
+position:absolute;
+
+inset:0;
+
+background:linear-gradient(
+135deg,
+#7d4bdb,
+#b388ff);
+
+border-radius:20px;
+
+box-shadow:
+
+0 20px 60px rgba(0,0,0,.45);
+
+}
+
+.front{
+
+position:absolute;
+
+inset:0;
+
+background:linear-gradient(
+135deg,
+#b388ff,
+#d7b9ff);
+
+clip-path:polygon(0 0,100% 0,50% 62%);
+
+transform-origin:top;
+
+transition:.8s;
+
+border-radius:20px;
+
+}
+
+.envelope.open .front{
+
+transform:rotateX(180deg);
+
+}
+
+.letter{
+
+position:absolute;
+
+left:8%;
+
+top:8%;
+
+width:84%;
+
+height:84%;
+
+background:white;
+
+color:#333;
+
+border-radius:18px;
+
+padding:22px;
+
+overflow:auto;
+
+transform:translateY(45px);
+
+opacity:0;
+
+transition:.8s;
+
+box-shadow:
+0 15px 35px rgba(0,0,0,.18);
+
+}
+
+.envelope.open .letter{
+
+transform:translateY(-22px);
+
+opacity:1;
+
+}
+
+/* =====================
+LETTER
+===================== */
+
+.letter h2{
+
+text-align:center;
+
+color:var(--purpleDark);
+
+margin-bottom:18px;
+
+font-size:30px;
+
+}
+
+.message{
+
+font-size:17px;
+
+line-height:1.9;
+
+color:#444;
+
+}
+
+.question{
+
+margin-top:30px;
+
+text-align:center;
+
+}
+
+.question h3{
+
+font-size:28px;
+
+margin-bottom:22px;
+
+color:var(--purpleDark);
+
+}
+
+/* =====================
+BUTTONS
+===================== */
+
+.buttons{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+margin-top:20px;
+
+}
+
+button{
+
+border:none;
+
+padding:15px 42px;
+
+border-radius:50px;
+
+font-size:20px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.35s;
+
+}
+
+#yesBtn{
+
+background:linear-gradient(
+90deg,
+var(--purpleDark),
+var(--purple));
+
+color:white;
+
+box-shadow:
+
+0 0 25px rgba(179,136,255,.4);
+
+}
+
+#yesBtn:hover{
+
+transform:scale(1.08);
+
+box-shadow:
+
+0 0 45px rgba(179,136,255,.8);
+
+}
+
+#noBtn{
+
+background:#ff5e78;
+
+color:white;
+
+position:relative;
+
+}
+
+/* =====================
+POPUP
+===================== */
+
+.overlay{
+
+position:fixed;
+
+inset:0;
+
+background:rgba(0,0,0,.45);
+
+backdrop-filter:blur(8px);
+
+opacity:0;
+
+visibility:hidden;
+
+transition:.35s;
+
+z-index:9998;
+
+}
+
+.overlay.show{
+
+opacity:1;
+
+visibility:visible;
+
+}
+
+.popup{
+
+position:fixed;
+
+top:50%;
+
+left:50%;
+
+transform:translate(-50%,-50%) scale(.75);
+
+background:white;
+
+color:#333;
+
+width:min(420px,90%);
+
+padding:40px;
+
+border-radius:28px;
+
+text-align:center;
+
+opacity:0;
+
+transition:.35s;
+
+z-index:9999;
+
+}
+
+.popup.show{
+
+opacity:1;
+
+transform:translate(-50%,-50%) scale(1);
+
+}
+
+.popup h2{
+
+color:var(--purpleDark);
+
+margin-bottom:12px;
+
+font-size:34px;
+
+}
+
+.popup p{
+
+line-height:1.8;
+
+font-size:18px;
+
+}
+
+.popup button{
+
+margin-top:22px;
+
+background:var(--purpleDark);
+
+color:white;
+
+}/* =====================
+RESPONSIVE
+===================== */
+
+@media (max-width:768px){
+
+.hero h1{
+
+font-size:42px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+}
+
+.glass{
+
+padding:35px 25px;
+
+}
+
+.envelope{
+
+width:280px;
+
+height:195px;
+
+}
+
+button{
+
+width:180px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="aurora"></div>
+
+<div class="cursorGlow" id="cursorGlow"></div>
+
+<div class="stars" id="stars"></div>
+
+<div class="overlay" id="overlay"></div>
+
+<section class="hero">
+
+<div class="container">
+
+<div class="glass">
+
+<h1>
+Happy Friendship Day 💜
+</h1>
+
+<p>
+
+<span id="typing"></span>
+
+</p>
+
+<a
+href="#letter"
+class="scrollBtn">
+
+Open Your Surprise 💌
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section
+class="envelopeSection"
+id="letter">
+
+<div
+class="envelope"
+id="envelope">
+
+<div class="back"></div>
+
+<div class="front"></div>
+
+<div class="letter">
+
+<h2>
+
+Dear Senior 💜
+
+</h2>
+
+<div class="message">
+
+<p>
+
+Hey Senior... 😊
+
+<br><br>
+
+Maybe we've known each other only for a short time,
+but these few months made me realize how special you are.
+
+<br><br>
+
+Thank you for always being kind,
+supportive,
+caring,
+and for making every conversation feel comfortable.
+
+<br><br>
+
+Your smile,
+your nature,
+your way of talking,
+and even your little habits
+make you truly unique.
+
+<br><br>
+
+No matter where life takes us,
+I hope our friendship always stays just like this.
+
+</p>
+
+<div class="question">
+
+<h3>
+
+Can I keep you forever as my Besttt Friend? 🥺💜
+
+</h3>
+
+<div class="buttons">
+
+<button id="yesBtn">
+
+YES 💜
+
+</button>
+
+<button id="noBtn">
+
+NO 😂
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<div
+class="popup"
+id="popup">
+
+<h2>
+
+Yayyyyy!! 💜
+
+</h2>
+
+<p>
+
+Best Friends Forever! 🫶✨
+
+</p>
+
+<button
+id="closePopup">
+
+Close
+
+</button>
+
+</div>
+<script>
+
+/* =====================
+TYPING EFFECT
+===================== */
+
+const typing=document.getElementById("typing");
+
+const message=
+"Every friendship has a beautiful story... Ours is my favourite. 💜";
+
+let index=0;
+
+function typeWriter(){
+
+if(index<message.length){
+
+typing.textContent+=message.charAt(index);
+
+index++;
+
+setTimeout(typeWriter,45);
+
+}
+
+}
+
+typeWriter();
+
+/* =====================
+CURSOR GLOW
+===================== */
+
+const cursorGlow=document.getElementById("cursorGlow");
+
+document.addEventListener("mousemove",(e)=>{
+
+cursorGlow.style.left=e.clientX+"px";
+
+cursorGlow.style.top=e.clientY+"px";
+
+});
+
+/* =====================
+CREATE STARS
+===================== */
+
+const stars=document.getElementById("stars");
+
+for(let i=0;i<250;i++){
+
+const star=document.createElement("span");
+
+star.className="star";
+
+star.style.left=Math.random()*100+"%";
+
+star.style.top=Math.random()*100+"%";
+
+star.style.opacity=Math.random();
+
+star.style.animationDelay=(Math.random()*3)+"s";
+
+star.style.transform=`scale(${Math.random()+0.4})`;
+
+stars.appendChild(star);
+
+}
+
+/* =====================
+SHOOTING STAR
+===================== */
+
+function createShootingStar(){
+
+const shoot=document.createElement("div");
+
+shoot.className="shooting";
+
+shoot.style.left=(Math.random()*40)+"%";
+
+shoot.style.top=(Math.random()*25)+"%";
+
+shoot.style.animationDuration=
+(5+Math.random()*3)+"s";
+
+document.body.appendChild(shoot);
+
+setTimeout(()=>{
+
+shoot.remove();
+
+},8000);
+
+}
+
+setInterval(createShootingStar,3500);
+
+/* =====================
+SAKURA PETALS
+===================== */
+
+function createPetal(){
+
+const petal=document.createElement("div");
+
+petal.className="petal";
+
+petal.innerHTML="🌸";
+
+petal.style.left=Math.random()*100+"vw";
+
+petal.style.fontSize=
+(18+Math.random()*14)+"px";
+
+petal.style.animationDuration=
+(8+Math.random()*4)+"s";
+
+document.body.appendChild(petal);
+
+setTimeout(()=>{
+
+petal.remove();
+
+},12000);
+
+}
+
+setInterval(createPetal,700);
+/* =====================
+ENVELOPE
+===================== */
+
+const envelope=document.getElementById("envelope");
+
+envelope.addEventListener("click",()=>{
+
+envelope.classList.toggle("open");
+
+});
+
+/* =====================
+POPUP
+===================== */
+
+const popup=document.getElementById("popup");
+const overlay=document.getElementById("overlay");
+const closePopup=document.getElementById("closePopup");
+
+function showPopup(){
+
+popup.classList.add("show");
+
+overlay.classList.add("show");
+
+}
+
+function hidePopup(){
+
+popup.classList.remove("show");
+
+overlay.classList.remove("show");
+
+}
+
+closePopup.addEventListener("click",hidePopup);
+
+overlay.addEventListener("click",hidePopup);
+
+/* =====================
+FLOATING HEARTS
+===================== */
+
+function createHeart(){
+
+const heart=document.createElement("div");
+
+heart.textContent=
+["💜","💖","💗","✨"][Math.floor(Math.random()*4)];
+
+heart.style.position="fixed";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.top="105vh";
+
+heart.style.fontSize=
+(18+Math.random()*18)+"px";
+
+heart.style.pointerEvents="none";
+
+heart.style.zIndex="9999";
+
+heart.style.transition=
+"transform 6s linear, opacity 6s linear";
+
+document.body.appendChild(heart);
+
+requestAnimationFrame(()=>{
+
+heart.style.transform=
+`translateY(-130vh) rotate(${720*Math.random()}deg)`;
+
+heart.style.opacity="0";
+
+});
+
+setTimeout(()=>{
+
+heart.remove();
+
+},6000);
+
+}
+
+/* =====================
+CONFETTI
+===================== */
+
+function createConfetti(){
+
+for(let i=0;i<180;i++){
+
+const piece=document.createElement("span");
+
+piece.style.position="fixed";
+
+piece.style.left="50%";
+
+piece.style.top="50%";
+
+piece.style.width="8px";
+
+piece.style.height="8px";
+
+piece.style.borderRadius="50%";
+
+piece.style.pointerEvents="none";
+
+piece.style.zIndex="9999";
+
+piece.style.background=
+`hsl(${Math.random()*360},100%,65%)`;
+
+document.body.appendChild(piece);
+
+const x=(Math.random()-0.5)*900;
+
+const y=(Math.random()-0.5)*700;
+
+piece.animate(
+
+[
+{
+transform:"translate(0,0) scale(1)",
+opacity:1
+},
+{
+transform:`translate(${x}px,${y}px) scale(0)`,
+opacity:0
+}
+],
+
+{
+duration:2200,
+easing:"cubic-bezier(.2,.8,.2,1)"
+}
+
+);
+
+setTimeout(()=>piece.remove(),2200);
+
+}
+
+}
+/* =====================
+YES BUTTON
+===================== */
+
+const yesBtn=document.getElementById("yesBtn");
+
+yesBtn.addEventListener("click",()=>{
+
+showPopup();
+
+createConfetti();
+
+/* Heart Rain */
+
+for(let i=0;i<120;i++){
+
+setTimeout(()=>{
+
+createHeart();
+
+},i*35);
+
+}
+
+/* Hero Glow */
+
+document.body.animate(
+
+[
+{
+filter:"brightness(1)"
+},
+{
+filter:"brightness(1.25)"
+},
+{
+filter:"brightness(1)"
+}
+],
+
+{
+duration:2500
+}
+
+);
+
+});
+
+
+/* =====================
+FUNNY NO BUTTON
+===================== */
+
+const noBtn=document.getElementById("noBtn");
+
+let noCount=0;
+
+const funnyText=[
+
+"Areyyy 😂",
+
+"Soch lo 😆",
+
+"Impossible 🤭",
+
+"Pakad ke dikhao 😜",
+
+"Almost 😏",
+
+"YES hi dabana padega 💜",
+
+"Bye Bye 😂"
+
+];
+
+function escapeButton(){
+
+noCount++;
+
+const x=(Math.random()*320)-160;
+
+const y=(Math.random()*220)-110;
+
+noBtn.style.transform=
+
+`translate(${x}px,${y}px)`;
+
+if(noCount<funnyText.length){
+
+noBtn.textContent=funnyText[noCount];
+
+}
+
+if(noCount>=7){
+
+noBtn.style.opacity="0";
+
+setTimeout(()=>{
+
+noBtn.style.display="none";
+
+},300);
+
+}
+
+}
+
+noBtn.addEventListener("mouseover",escapeButton);
+
+noBtn.addEventListener("click",escapeButton);
+
+
+/* =====================
+IDLE HEARTS
+===================== */
+
+setInterval(()=>{
+
+if(Math.random()>.5){
+
+createHeart();
+
+}
+
+},2500);
+/* =====================
+PAGE LOAD ANIMATION
+===================== */
+
+window.addEventListener("load",()=>{
+
+document.body.animate(
+
+[
+{
+opacity:0,
+transform:"scale(1.02)"
+},
+{
+opacity:1,
+transform:"scale(1)"
+}
+],
+
+{
+duration:900,
+fill:"forwards",
+easing:"ease-out"
+}
+
+);
+
+/* Initial Petals */
+
+for(let i=0;i<20;i++){
+
+setTimeout(createPetal,i*180);
+
+}
+
+/* Initial Hearts */
+
+for(let i=0;i<15;i++){
+
+setTimeout(createHeart,i*220);
+
+}
+
+/* First Shooting Star */
+
+setTimeout(createShootingStar,1200);
+
+});
+
+/* =====================
+SMOOTH SCROLL REVEAL
+===================== */
+
+const observer=new IntersectionObserver((entries)=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.animate(
+
+[
+{
+opacity:0,
+transform:"translateY(40px)"
+},
+{
+opacity:1,
+transform:"translateY(0)"
+}
+],
+
+{
+duration:900,
+fill:"forwards",
+easing:"ease-out"
+}
+
+);
+
+}
+
+});
+
+},
+{
+threshold:0.15
+});
+
+document.querySelectorAll(".glass,.envelope")
+.forEach(el=>observer.observe(el));
+
+</script>
+
+</body>
+
+</html>
