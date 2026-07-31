@@ -544,7 +544,7 @@ position:relative;
 
 width:340px;
 
-height:235px;
+height:420px;
 
 cursor:pointer;
 
@@ -616,7 +616,8 @@ top:8%;
 
 width:84%;
 
-height:84%;
+min-height:520px;
+height:auto;
 
 background:white;
 
@@ -626,7 +627,7 @@ border-radius:18px;
 
 padding:22px;
 
-overflow:auto;
+overflow:visible;
 
 transform:translateY(45px);
 
@@ -1452,7 +1453,7 @@ createHeart();
 
 }
 
-},2500);
+},6000);
 /* =====================
 PAGE LOAD ANIMATION
 ===================== */
@@ -1490,11 +1491,7 @@ setTimeout(createPetal,i*180);
 
 /* Initial Hearts */
 
-for(let i=0;i<15;i++){
 
-setTimeout(createHeart,i*220);
-
-}
 
 /* First Shooting Star */
 
